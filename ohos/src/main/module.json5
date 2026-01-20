@@ -1,0 +1,10 @@
+{
+  "module": {
+    "name": "flutter_bmflocation",
+    "type": "har",
+    "deviceTypes": [
+      "default",
+      "tablet"
+    ]
+  }
+}
